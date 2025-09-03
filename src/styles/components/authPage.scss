@@ -1,0 +1,51 @@
+.auth-page-wrapper {
+  background: url("src/assets/images/bg.png");
+  background-size: cover;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  .form-wrapper {
+    background-color: $c-white;
+    max-width: 800px;
+    width: 100%;
+    padding: 40px 80px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px $c-black-transparent-3;
+
+    .title-wrapper {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 40px;
+
+      .title {
+        font-size: 24px;
+        font-weight: 600;
+
+        &-accent {
+          color: $c-accent-color;
+        }
+      }
+    }
+    .auth-extras {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+
+      .remember-wrap {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+      }
+      .forgot-link {
+        color: $c-accent-color;
+        text-decoration: underline;
+      }
+    }
+    .btn-wrap {
+      text-align: center;
+    }
+  }
+}

@@ -1,0 +1,31 @@
+.home-page {
+  display: flex;
+  min-height: 100vh;
+
+  .home-page-content {
+    display: flex;
+    border: 1px solid $c-black-transparent-3;
+    width: 100%;
+    margin: 20px;
+    border-radius: 20px;
+  }
+
+  .content {
+    width: 100%;
+    border: 1px solid $c-black-transparent-3;
+
+    .content-header {
+      padding: 15px;
+      background: $c-gray-1;
+      color: $c-accent-color;
+      font-weight: 500;
+      display: flex;
+      justify-content: space-between;
+    }
+  }
+
+  .arrow-btn {
+    padding: 10px;
+  }
+
+}

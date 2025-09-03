@@ -1,0 +1,14 @@
+.input-wrapper {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+
+  .input-label {
+    color: $c-label;
+  }
+
+  .input-field {
+    border: 1px solid $c-black;
+    padding: 10px;
+  }
+}

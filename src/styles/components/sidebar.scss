@@ -1,0 +1,55 @@
+.sidebar-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  min-height: 100vh;
+  max-width: 400px;
+  width: 100%;
+  border-right: 1px solid $c-black-transparent-3;
+  background-color: $c-white;
+
+  .sidebar-top {
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+  }
+
+  .burger-btn {
+    width: 30px;
+    height: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+
+    span {
+      display: block;
+      height: 3px;
+      background: #000;
+      border-radius: 2px;
+      transition: 0.3s ease;
+    }
+  }
+
+  .nav-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 20px;
+  }
+  .active {
+    background-color: $c-forte;
+    color: $c-white;
+
+  }
+
+  .nav-icon {
+    width: 32px;
+    height: 32px;
+  }
+}

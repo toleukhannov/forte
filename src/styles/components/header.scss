@@ -1,0 +1,11 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background-color: $c-white;
+  box-shadow: 0 4px 8px 0 $c-black-transparent-3;
+}
+.logo-img {
+  height: 32px;
+}
