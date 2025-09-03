@@ -8,7 +8,7 @@ const RequestPage = () => {
     <div className={'request-page-wrapper'}>
       <div className='request-title'>Запрос #{id}</div>
       <textarea readOnly={true} value={"Text"} className="request-text"/>
-      <div className='btn-wrapper'>
+      <div className='btns-wrapper'>
         <button className='delete-btn'>Удалить</button>
         <button className='approve-btn'>Принять</button>
       </div>

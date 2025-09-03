@@ -1,7 +1,16 @@
 .request-page-wrapper {
   padding: 20px;
 }
+.btns-wrapper {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
 
+.request-title {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
 .delete-btn {
   padding: 5px 10px;
   background-color: $c-gray-1;
